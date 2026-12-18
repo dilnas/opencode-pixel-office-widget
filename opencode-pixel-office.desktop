@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=OpenCode Pixel Office
+Comment=Live pixel-art visualization of Claude Code / OpenCode agent activity, pinned as a bottom-right desktop widget
+Exec=sh -c "$HOME/.opencode/pixel-office/start-widget.sh"
+X-GNOME-Autostart-enabled=true
+Terminal=false
